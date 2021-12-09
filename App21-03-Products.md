@@ -50,7 +50,7 @@ Test your app by:-
 
 *to be replaced by the student*
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-22040/blob/master/app213-products/tests/TEST1.PNG)
-![Product Tests](https://github.com/BNU-CO452/bluej-apps21-22040/blob/master/app213-products/tests/TEST1.PNG)
+![Product Tests](https://github.com/BNU-CO452/bluej-apps21-22040/blob/master/app213-products/tests/TEST2.PNG)
 
 *this image should be replaced by a screen shot taken by the student*
 
